@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Music",
+    "slug": "netease-music",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.music.ios"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.music.android"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
